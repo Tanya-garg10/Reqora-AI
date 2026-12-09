@@ -291,16 +291,30 @@ Reqora AI introduces an AI-powered approach that helps teams:
 
 <div align="center">
 
-### 🚀 Project Leadership & Contributors
+### 🚀 Meet the Team Behind Reqora AI
 
-| Name | Designation | Responsibilities |
-|:---|:---|:---|
-| **Mohammad Jubaid** | 👑 Team Leader | Frontend Development, UI/UX Design, Product Research & Quality Assurance |
-| **Tanya Garg** | 💻 Team Member | Full-Stack Development, AI/ML Integration, Backend Development & Architecture |
+<table>
+<tr>
+<td align="center" width="50%">
 
-### 🤝 Built with Innovation & Teamwork
+### 👑 Mohammad Jubaid
+**Team Leader**
 
-*Turning ideas into intelligent solutions.*
+Frontend Development • UI/UX Design • Product Research • Quality Assurance
+
+</td>
+<td align="center" width="50%">
+
+### 💻 Tanya Garg
+**Team Member**
+
+Full-Stack Development • AI/ML Integration • Backend Development • System Architecture
+
+</td>
+</tr>
+</table>
+
+**Together, transforming ambiguity into clarity through innovation and collaboration.**
 
 </div>
 
