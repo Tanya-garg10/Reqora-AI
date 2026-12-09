@@ -287,10 +287,22 @@ Reqora AI introduces an AI-powered approach that helps teams:
 
 **Reqora AI — Because every successful project starts with clear requirements.**
 
-## 👨‍💻 Author
+## 👨‍💻 Authors & Project Team
 
-- **Mohammad Jubaid**
-- **Tanya Garg**
+<div align="center">
+
+### 🚀 Project Leadership & Contributors
+
+| Name | Designation | Responsibilities |
+|:---|:---|:---|
+| **Mohammad Jubaid** | 👑 Team Leader | Frontend Development, UI/UX Design, Product Research & Quality Assurance |
+| **Tanya Garg** | 💻 Team Member | Full-Stack Development, AI/ML Integration, Backend Development & Architecture |
+
+### 🤝 Built with Innovation & Teamwork
+
+*Turning ideas into intelligent solutions.*
+
+</div>
 
 <p align="center">
   ⭐ If you find Reqora AI useful, consider giving this repository a star!
