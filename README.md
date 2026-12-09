@@ -289,8 +289,8 @@ Reqora AI introduces an AI-powered approach that helps teams:
 
 ## 👨‍💻 Author
 
-**Mohammad Jubaid**
-**Tanya Garg**
+- **Mohammad Jubaid**
+- **Tanya Garg**
 
 <p align="center">
   ⭐ If you find Reqora AI useful, consider giving this repository a star!
