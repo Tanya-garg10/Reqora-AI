@@ -12,8 +12,6 @@
   <img src="https://img.shields.io/badge/Status-Active-success?style=for-the-badge" />
 </p>
 
----
-
 ## 💡 Overview
 
 **Reqora AI** is an intelligent, full-stack requirement analysis platform designed to eliminate ambiguity in software project planning.
@@ -32,8 +30,6 @@ Powered by Google's Gemini AI, Reqora analyzes user requirements and generates:
 - 🧠 Context-Aware Requirement Interpretation
 
 **Our Mission:** Turn ambiguity into clarity and make software project planning smarter, faster, and more reliable.
-
----
 
 ## ✨ Key Features
 
@@ -58,8 +54,6 @@ Allows users to explore the application without a Gemini API key through clearly
 ### 7. Secure API Architecture
 Keeps Gemini API credentials on the server and validates requests and AI responses using Zod.
 
----
-
 ## 🛠️ Tech Stack
 
 | Technology | Purpose |
@@ -74,8 +68,6 @@ Keeps Gemini API credentials on the server and validates requests and AI respons
 | Google Gemini AI | AI-powered analysis |
 | @google/genai | Gemini integration |
 | dotenv | Environment configuration |
-
----
 
 ## 🏗️ System Architecture
 
@@ -97,8 +89,6 @@ flowchart TD
     L --> M
 ```
 
----
-
 ## ⚙️ Application Workflow
 
 | Step | Process | Description |
@@ -110,8 +100,6 @@ flowchart TD
 | 05 | Evidence Verification | Original quotes are checked |
 | 06 | Output Validation | Structured response is validated |
 | 07 | Final Results | Project brief and checklists are displayed |
-
----
 
 ## 📂 Project Structure
 
@@ -137,8 +125,6 @@ Reqora-AI/
 ```
 
 *Note: The structure above is representative. Actual folders may vary depending on the implementation.*
-
----
 
 ## 🚀 Getting Started
 
@@ -190,8 +176,6 @@ npm run dev
 http://localhost:3000
 ```
 
----
-
 ## 🔌 API Documentation
 
 ### Health Check
@@ -237,8 +221,6 @@ POST /api/analyze
 - Validates structured output.
 - Returns the generated requirement analysis.
 
----
-
 ## 🧪 Demo Mode
 
 Reqora AI supports a local Demo Mode for users who do not have a Gemini API key.
@@ -252,8 +234,6 @@ Reqora AI supports a local Demo Mode for users who do not have a Gemini API key.
 - Never presents mock results as live AI analysis.
 
 If Gemini is unavailable, the application returns a safe error and offers Demo Mode.
-
----
 
 ## 🔐 Security & Privacy
 
@@ -269,8 +249,6 @@ Security and data privacy are important parts of Reqora AI.
 
 **Important:** Never commit your actual Gemini API key to GitHub.
 
----
-
 ## 🎯 Real-World Applications
 
 Reqora AI can be useful for:
@@ -281,8 +259,6 @@ Reqora AI can be useful for:
 - 🤝 Business Analysts
 - 🚀 Startup Founders
 - 📊 Product Management Teams
-
----
 
 ## 🔮 Future Enhancements
 
@@ -296,8 +272,6 @@ Potential future improvements include:
 - [ ] Jira and Trello integration.
 - [ ] Advanced requirement prioritization.
 - [ ] User authentication and project workspace.
-
----
 
 ## 🌟 Why Reqora AI?
 
@@ -313,17 +287,10 @@ Reqora AI introduces an AI-powered approach that helps teams:
 
 **Reqora AI — Because every successful project starts with clear requirements.**
 
----
-
 ## 👨‍💻 Author
 
 **Mohammad Jubaid**
 **Tanya Garg**
-
-- GitHub: [@mohammadjubaid76-collab](https://github.com/mohammadjubaid76-collab)
-
-
----
 
 <p align="center">
   ⭐ If you find Reqora AI useful, consider giving this repository a star!
