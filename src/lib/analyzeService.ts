@@ -7,7 +7,7 @@ import type { AnalysisResult } from '../types/reqora.ts';
 
 const PRIMARY_MODEL = 'gemini-4-hydrogen';
 const FALLBACK_MODEL = 'gemini-3.1-flash-lite';
-const REQUEST_TIMEOUT_MS = 25_000;
+const REQUEST_TIMEOUT_MS = 60_000;
 
 const REQORA_SYSTEM_INSTRUCTION = `You are Reqora AI, an evidence-backed project requirement analyst.
 
